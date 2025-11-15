@@ -1,0 +1,172 @@
+.homeContainer{
+    background-color: black;
+    /* height: 100vh; */
+}
+.homePage{
+  padding-left: 18%;
+  padding-right: 18%;
+  padding-top: 3%;
+}
+
+.topNavBar{
+  background-color: red;
+  padding: 10px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  
+}
+.topNavBar h1{
+    margin-right: 15px;
+    color: white;
+    font-weight: 400;
+    font-size: 18px;
+    /* font-style: italic; */
+    font-style: initial;
+}
+.topNavBar .avatar{
+    margin-right: 10px;
+}
+
+.nav_bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.right_nav_bar{
+    display: flex;
+}
+.right_nav_bar Button{
+    color: white;
+    font-weight: 300;
+    font-style:oblique;
+    cursor: pointer;
+    font-size:1em;
+    margin-right: 10px;
+    font-style: italic;
+   
+}
+
+.left_nav_bar{
+    display: flex;
+    
+    align-items: center;
+}
+.left_nav_bar Button{
+    font-weight: 600;
+    cursor: pointer;
+    font-style: italic;
+    color: red;
+    
+    font-size:1.4em;
+    margin-right: 10px;
+}
+.left_nav_bar button:active{
+    padding: 7px;
+}
+
+.IconHeader{
+    font-size: 34px;
+    color: red;
+    margin-top: 20px;
+    margin-left: 50px;
+    font-weight: 400;
+    font-style: oblique;
+}
+
+.SearchBar{
+    width: 80%;
+    background-color: black;
+    border: 1px solid red;
+    outline: 1px solid red;
+    padding: 9px;
+}
+.SearchBar:active{
+    outline:1px solid red;
+}
+
+
+
+.trandingContainer{
+    /* width:200px; */
+    align-self: center;
+}
+.tslider{
+   
+   height: 400px;
+   text-align: center;
+   margin: auto;
+   position: relative;
+   width: 30%;
+   display: grid;
+   place-items: center;
+   overflow: hidden;
+}
+
+
+.tslide-track{
+    padding: 20px;
+   display: flex;
+   width:calc(300px * 18);
+   /* width:100%; */
+   animation: scroll 60s linear infinite;
+}
+
+.tslide{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    flex-direction: column;
+    perspective: 100px;
+}
+.img{
+    border:2px solid gold;
+    padding: 15px;
+    border-radius: 10px;
+    height: 300px;
+   width:100%;
+   margin-top: -70px;
+   transition: transform 1s;
+   border-radius: 8px;
+}
+@keyframes scroll{
+   0%{
+      transform: translateX(0);
+   }
+   100%{
+      transform: translateX(calc(-150px * 9));
+   }
+}
+.slide-track:hover{
+   animation-play-state: paused;
+}
+
+.slider::before,
+.slider::after{
+   background:linear-gradient(to right,rgba(255,255,255,1) 0%,rgba(255,255,255,0),100%);
+   content: "";
+   height: 100%;
+   position:absolute;
+   width: 15%;
+   z-index: 1;
+}
+.slider::before{
+   left: 0;
+   right: 0;
+}
+.slider::after{
+   right: 0;
+   top: 0;
+   transform: rotateZ(100deg);
+}
+
+.wTrand{
+    background:linear-gradient(90deg,#d4af37,#b8860b);
+    border:none;
+    color: black;
+    padding: 5px;
+    border-radius: 5px;
+    margin-top: 20px;
+}

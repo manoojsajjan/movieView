@@ -1,0 +1,199 @@
+.LoginPage{
+    height: 100vh;
+    /* background-color: rgba(0, 0, 0, 0.441); */
+    background:url("venti-views-lI7dlA5VBp8-unsplash.jpg");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: black;
+    align-content: center;
+    position: relative;
+    z-index: 2;
+    
+}
+
+.LoginPage form{
+    
+    margin: auto;
+    background:url("cool-geometric-triangular-figure-neon-laser-light-great-backgrounds-wallpapers.jpg") ;
+    align-items: center;
+    text-align: center;
+    background-position: center;
+    background-size:contain;
+    width: 600px;
+    height: auto;
+    padding:20px;
+    background-color: black;
+    border-radius: 20px;
+}
+.SignInPage{
+    height: 100vh;
+    background:url("venti-views-lI7dlA5VBp8-unsplash.jpg");
+    background-position: center;
+    background-color: black;
+    background-size: contain;
+    background-repeat: no-repeat;
+    align-content: center;
+    position: relative;
+    z-index: 2;
+
+}
+.SignInPage form{
+    margin: auto;
+    background:url("cool-geometric-triangular-figure-neon-laser-light-great-backgrounds-wallpapers.jpg") ;
+    align-items: center;
+    text-align: center;
+    background-position: center;
+    background-size:contain;
+    width: 600px;
+    height: auto;
+    padding:20px;
+    background-color: black;
+} 
+
+@property --angle{
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+} 
+
+.SignInPage form::after ,.SignInPage form::before{
+    content: '';
+    position: absolute;
+    width: 610px;
+    height: 340px;
+   background-image: conic-gradient(from var(--angle),transparent,70%,blue);
+    top: 50%;
+    translate: -50% -50%;
+    border-radius: 10px;
+    z-index: -1;
+    animation: 3s spin linear infinite;
+} 
+
+.LoginPage form::after,.LoginPage form::before{
+    content: '';
+    position: absolute;
+    width: 610px;
+    height: 570px;
+   background-image: conic-gradient(from var(--angle),transparent,70%,blue);
+    top: 50%;
+    translate: -50% -50%;
+    border-radius: 10px;
+    z-index: -1;
+    animation: 3s spin linear infinite;
+}
+
+@keyframes spin{
+    from{
+  --angle:0deg;
+    }to{
+   --angle:360deg;
+    }
+}
+
+.SignInPage form::before{
+    filter: blur(1.5rem);
+}
+.LoginPage form::before{
+    filter: blur(1.5rem);
+}
+.LoginField{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.labelFields {
+   margin-left: 30px;
+   display: flex;
+   width: 100%;
+   flex-direction: column;
+}
+
+label{
+    margin: 15px;
+    color: red;
+    font-weight: 600;
+    font-size:17px;
+
+}
+
+.inputFields{
+    align-items: center;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+}
+input{
+    background-color: black;
+    border-color: red;
+    padding: 2px;
+    border-radius: 2px;
+    margin: 20px;
+    /* border:1px solid red; */
+    animation: showing 1s linear infinite;
+}
+@keyframes showing{
+    0%{
+        border: 1px solid red;
+        filter: blur(100);
+    }
+    100%{
+        border:1px solid blue;
+        filter: blur(90);
+    }
+}
+
+input:focus{
+    outline:1px solid rgb(249, 4, 4);
+    box-shadow: 8px 8px 100px rgb(249, 1, 1);
+    color: white;
+    
+}
+.activebtn:focus{
+    outline:1px solid rgb(255, 5, 5);
+    box-shadow: 1px 1px 100px red;
+}
+
+.LoginBtn{
+    background-color: rgb(240, 59, 59);
+    color:white;
+    text-align: center;
+    width: 100px;
+    padding: 8px;
+    border-radius: 10px;
+    margin-right: 40px;
+}
+.LoginHeader{
+    font-size: 25px;
+    color: white;
+    font-weight: 400;
+    text-align: center;
+    /* margin-top: 30px; */
+}
+.signinLink{
+    text-align: left;
+    margin-left: 40px;
+    margin-top: 10px;
+    color: white;
+    
+}
+.signinLink a{
+   color:red;
+   cursor: pointer;
+}
+.signinLink a:active{
+    text-decoration: underline;
+}
+.signinLink button:hover{
+    text-decoration: underline;
+}
+
+.signinLink button:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+
+
+

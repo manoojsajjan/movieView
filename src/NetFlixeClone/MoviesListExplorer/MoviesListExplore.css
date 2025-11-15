@@ -1,0 +1,30 @@
+.moviesListExploreCont{
+    /* height: 100vh; */
+    background-color: black;
+    /* height: 100vh; */
+    overflow-x: scroll;
+}
+
+.exInput{
+    border: 3px solid white !important;
+}
+
+.exploreLists{
+    margin-top: 30px;
+    padding-top: 100px;
+    margin-right: 200px;
+    margin-left: 200px;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.exploreItem{
+    width:150px;
+
+}
+.exploreItem img{
+    width: 100%;
+}

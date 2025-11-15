@@ -1,0 +1,80 @@
+.profileForm{
+    background-color: black;
+    height:100vh
+}
+.profileContainer{
+    background-color: black;
+    height:100vh;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.profileBox{
+    border:1px solid red;
+    background-color: black;
+    display: flex;
+    /* flex:2; */
+    padding: 50px;
+    justify-content: space-around;
+    width: 40%;
+}
+
+.profileLabels{
+    display: flex;
+    flex-direction: column;
+}
+
+.profileInfo{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+.profileLabels label{
+    color: white;
+    border:1px solid blue;
+    text-decoration: underline;
+    padding: 5px;
+}
+.profileInfo label{
+    border:1px solid blue;
+    padding: 5px;
+    color: white;
+    animation:change 3s linear infinite;
+}
+
+.profileForm h1{
+color: red;
+text-align: center;
+position: relative;
+top: 30%;
+font-size: 25px;
+text-decoration: underline;
+}
+
+.backbtn{
+    background-color: red;
+    padding: 4px;
+    width: 100px;
+    margin: 10px;
+    color: white;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.up-btn-div{
+    background-color: red;
+    position: relative;
+    top: 20%;
+    right:25%;
+    margin-top: 30px;
+    color: white;
+    padding: 5px;
+    width: 140px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+.up-btn-div:active{
+    transform:scale(1.2)
+}
